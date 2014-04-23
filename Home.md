@@ -1,2 +1,2 @@
-[Development Setup](Development-Setup)
-[Distribution](Distribution)
+* [Development Setup](Development-Setup)
+* [Distribution](Distribution)
