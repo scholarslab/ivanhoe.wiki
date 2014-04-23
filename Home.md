@@ -1,1 +1,2 @@
-Welcome to the ivanhoe wiki!
+[Development Setup)(Development-Setup)
+[Distribution](Distribution)
